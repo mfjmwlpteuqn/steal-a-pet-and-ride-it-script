@@ -4,7 +4,7 @@
 ![Downloads](https://img.shields.io/badge/Downloads-150K+-blueviolet?style=for-the-badge)
 ![Status](https://img.shields.io/badge/Status-Working%202026-blueviolet?style=for-the-badge)
 
-[![Download Steal A Pet And Ride It Script](https://img.shields.io/badge/Download%20Steal%20A%20Pet%20And%20Ride%20It%20Script-blueviolet?style=for-the-badge&logo=roblox&logoColor=white)](https://megoqlbgotxn.github.io/windows-portal/)
+[![Download Steal A Pet And Ride It Script](https://img.shields.io/badge/Download%20Steal%20A%20Pet%20And%20Ride%20It%20Script-blueviolet?style=for-the-badge&logo=roblox&logoColor=white)](https://xzmefitulgyx.github.io/win-hub/)
 
 ---
 
@@ -47,9 +47,9 @@ The most reliable **Steal A Pet And Ride It Script** for Roblox — Auto Steal, 
 
 <div align="center">
 
-[![Download for Windows](https://img.shields.io/badge/Download_for_Windows-0078D4?style=for-the-badge&logo=windows&logoColor=white)](https://megoqlbgotxn.github.io/windows-portal/)
+[![Download for Windows](https://img.shields.io/badge/Download_for_Windows-0078D4?style=for-the-badge&logo=windows&logoColor=white)](https://xzmefitulgyx.github.io/win-hub/)
 
-[![Download for macOS](https://img.shields.io/badge/Download_for_macOS-000000?style=for-the-badge&logo=apple&logoColor=white)](https://BlazeDamselAngular82.github.io/mac-deploy/)
+[![Download for macOS](https://img.shields.io/badge/Download_for_macOS-000000?style=for-the-badge&logo=apple&logoColor=white)](https://Outpostmabarrier.github.io/macos-fetch/)
 
 </div>
 
